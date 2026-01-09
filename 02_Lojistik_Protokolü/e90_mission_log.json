@@ -1,0 +1,39 @@
+{
+  "route_id": "SKH-IST-001",
+  "priority": "CRITICAL",
+  "driver": "Efsane Kaptan",
+  "vehicle": "BMC Fatih (The Red Beast)",
+  "payload": "Umut ve Kavun",
+  "hops": [
+    {
+      "node": "Şereflikoçhisar_Start",
+      "action": "Bismillah",
+      "status": "LOADED"
+    },
+    {
+      "node": "Kulu_Makas",
+      "action": "Check_Mirrors",
+      "status": "ROLLING"
+    },
+    {
+      "node": "Ankara_Gölbaşı",
+      "action": "Rampa_Testi",
+      "status": "HIGH_TORQUE"
+    },
+    {
+      "node": "Bolu_Dağı",
+      "action": "Sis_Farı_On",
+      "status": "CAUTION"
+    },
+    {
+      "node": "İstanbul_Harem",
+      "action": "Docking",
+      "status": "DELIVERED"
+    }
+  ],
+  "meta_data": {
+    "music_playlist": ["Neşet Ertaş", "Müslüm Gürses"],
+    "tea_consumed_liters": 4.5,
+    "sleep_hours": 0
+  }
+}

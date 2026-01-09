@@ -1,0 +1,25 @@
+# SKH IMMUTABLE MEMORY DUMP v1.0
+# FORMAT: SALT_CRYSTAL_ENCODING (SCE-8)
+# STATUS: PRESERVED FOREVER
+
+[CONSTANTS]
+HONOR_CODE = "Söz ağızdan bir kere çıkar"
+HOSPITALITY_LIMIT = INFINITE
+BETRAYAL_TOLERANCE = 0
+TEA_TEMPERATURE = 98.6C (Rabbit Blood)
+
+[STRUCT: CHARACTER]
+struct Sereflikochisarli {
+    bool fear = false;
+    bool patience = true;
+    int  stamina = MAX_INT;
+    string memory = "Elephant_Grade";
+}
+
+[STORAGE_BLOCKS]
+BLOCK_001: "1936'da gelen o ilk kamyonun sesi..."
+BLOCK_002: "Tuz Gölü'nde gün batımının kızıla çalan rengi..."
+BLOCK_003: "Peçenek Barajı'nın serinliği..."
+BLOCK_004: "E-90 karayolunun bitmek bilmeyen uğultusu..."
+
+# CHECKSUM: SALT_IS_PURE

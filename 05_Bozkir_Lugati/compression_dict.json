@@ -1,0 +1,31 @@
+{
+    "dictionary_name": "BOZKIR_DL_v2 (Deep Learning)",
+    "terms": [
+        {
+            "term": "N'örüyon",
+            "type": "Function",
+            "return_type": "HealthStatus",
+            "complexity": "O(1)"
+        },
+        {
+            "term": "Gadaşım",
+            "type": "AuthToken",
+            "description": "Used to establish trusted connection between nodes."
+        },
+        {
+            "term": "La",
+            "type": "SyntacticSugar",
+            "description": "Sentence terminator or emphasis marker. Like '; ' or '!' but audio-based."
+        },
+        {
+            "term": "Zahmeri",
+            "type": "EnvironmentalVariable",
+            "description": "Extreme cold, system freeze conditions."
+        },
+        {
+            "term": "Bostan",
+            "type": "Database",
+            "description": "Source of all food and melon intake."
+        }
+    ]
+}

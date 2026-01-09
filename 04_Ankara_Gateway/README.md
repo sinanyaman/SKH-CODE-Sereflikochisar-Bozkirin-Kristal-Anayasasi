@@ -1,16 +1,15 @@
-# 04_Ankara_Gateway (The Capital Gateway)
+# 🏛️ 04_Ankara_Gateway (The Capital Gateway)
 
-> **"Burası dingonun ahırı değil, Ankara'nın kapısıdır."**
+## 🛡️ Güvenlik Duvarı (The Imperial Firewall)
+Ankara'nın güney kapısında duran bu modül, bir şehrin girişinden çok daha fazlasıdır. Burası **"Stateful Packet Inspection"** (Durum Denetimli Paket İnceleme) yapan devasa bir güvenlik katmanıdır.
 
-Bu modül, Şereflikoçhisar'ın jeostratejik konumu gereği üstlendiği "Firewall" görevini anlatır. Ankara'ya güneyden gelen her tehdit, önce burada filtrelenir.
+Anadolu'nun dört bir yanından gelen akış (Traffic), burada filtrelenir.
+*   **Whitelist:** Dostlar, hemşehriler, iyi niyetliler. (Doğrudan Geçiş)
+*   **Blacklist:** Art niyetliler, bozguncular. (Drop Packet)
+*   **Grey-list:** Şüpheliler. (Quarantine / Çay Ismarlayıp Sorgulama)
 
-## 🏰 Deep Packet Inspection (Derin Paket İnceleme)
-Bir yabancı şehre girdiğinde, oturuşundan kalkışından kim olduğu anlaşılır.
-*   **Behavioral Analysis:** Biz virüs imzasına (signature) bakmayız. Davranışa bakarız. Eğer bir paket (veri), halden anlamıyorsa, selam vermeyi bilmiyorsa (Handshake hatası), o paket "Malicious" (Kötü Niyetli) olarak işaretlenir ve sınırdan içeri sokulmaz.
+## 🌉 Köprü Fonksiyonu (Bridge Mode)
+Biz, İç Anadolu ile Akdeniz/Güneydoğu arasındaki protokol çeviriciyiz (Protocol Converter). Kültürler burada yumuşar, lehçeler burada harmanlanır. Adana'nın sıcağı ile Ankara'nın ayazı burada "Merge" (Birleşme) olur.
 
-## 🛑 Rate Limiting (Hız Sınırlama)
-Herkes elini kolunu sallayarak geçemez.
-*   **Throttling:** Aşırı istek (Request Flood) gönderen IP adresleri, "Çay İçmeye Davet Edilir" (Tarpit). Saldırgan, sistemi yavaşlatmaya çalışırken, aslında kendisi yavaşlar ve Şereflikoçhisar'ın sakinliğinde kaybolur.
-
-## 🛡️ The Great Steppe Firewall
-Çin Seddi (Great Firewall of China) insan yapısıdır, aşılabilir. Bozkır Ayazı (Great Steppe Firewall) doğaldır, aşılamaz.
+## 🚨 Erken Uyarı Sistemi (IDS - Intrusion Detection System)
+Tarihsel olarak Tuz Gölü havzası, orduların geçiş güzergahıdır. Buradaki bir hareketlilik, yaklaşan bir değişimin (veya tehlikenin) ilk sinyalidir. Koçhisarlı, havayı koklayarak yarın ne olacağını bilir (Predictive Analytics).

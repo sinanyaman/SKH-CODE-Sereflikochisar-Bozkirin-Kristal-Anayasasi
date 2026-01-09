@@ -1,0 +1,24 @@
+Policy: ANKARA_GATEWAY_V4
+Status: ACTIVE
+Enforcement: STRICT
+
+rule "Allow_Logistics" {
+    source: ANY
+    destination: TURKEY_ALL
+    protocol: E-90
+    action: ALLOW
+    qos: HIGH_PRIORITY
+}
+
+rule "Filter_Malicious" {
+    source: UNKNOWN
+    behavior: "Suspicious"
+    action: INVESTIGATE
+    method: "Ask 'Nörüyon' and analyze micro-expressions"
+}
+
+rule "Hospitality_Override" {
+    condition: "Traveler is stranded"
+    action: BYPASS_SECURITY
+    execute: "Offer_Soup_and_Tea"
+}
