@@ -6,6 +6,17 @@
 ### The Crystal Code of Honor & Steppe Logistics Doctrine
 
 <div align="center">
+
+[![Build Status](https://img.shields.io/badge/System-Operational-success?style=for-the-badge&logo=linux)](https://github.com/byc-core)
+[![License](https://img.shields.io/badge/License-Salt_v1.0-blue?style=for-the-badge&logo=gnu-bash)](https://github.com/byc-core)
+[![Uptime](https://img.shields.io/badge/Uptime-100%25_Guaranteed-green?style=for-the-badge&logo=prometheus)](https://github.com/byc-core)
+[![Tea Warning](https://img.shields.io/badge/Tea_Level-Critical-red?style=for-the-badge&logo=java)](https://github.com/byc-core)
+[![Region](https://img.shields.io/badge/Region-Central_Anatolia-yellow?style=for-the-badge&logo=google-maps)](https://github.com/byc-core)
+
+</div>
+
+
+<div align="center">
   <a href="https://www.youtube.com/watch?v=N6LVAaiaDkc" target="_blank">
     <img 
       src="https://img.youtube.com/vi/N6LVAaiaDkc/maxresdefault.jpg" 
@@ -27,6 +38,45 @@ Bu repository, Tuz Gölü’nün mineralleriyle sertleşmiş, kavun kokusuyla ha
 **SKH-CODE**, antik çağların İpek Yolu üzerindeki kervansaray geleneğinden, modern Türkiye’nin E-90 karayolu üzerindeki lojistik ağlarının merkez üssüne kadar Şereflikoçhisar’ın geçirdiği muazzam ve sancılı dönüşümü mikroskobik bir detayla, adeta bir cerrah titizliğiyle inceler. Tarih boyunca medeniyetlerin geçiş güzergahı olan bu topraklar, sadece yük taşımamış, aynı zamanda kültür, dert ve hikaye taşımıştır. Bozkırın sonsuzluğunu ve dinginliğini ruhunda taşıyan Şereflikoçhisar; uçsuz bucaksız, ufuk çizgisi görünmeyen düzlüklerin verdiği derin bilgelikle **"Sessiz, Derin ve Sarsılmaz"** bir yönetim doktrini sunar. Bizim kodlarımız bağırmaz, şov yapmaz; sadece ve sadece çalışır. Bizim algoritmalarımız kargaşa çıkarmaz, var olan kaosu bir düzene (Order) sokar.
 
 Bu coğrafya, haritada bakıldığında sadece Ankara ile Adana'yı bağlayan E-90 karayolu üzerinde, otobüslerin mola verdiği basit bir duraklama noktası gibi görünebilir. Ancak bu yüzeysel bakış, buzdağının (veya tuz dağının) sadece görünen yüzüdür. Derinlemesine analiz edildiğinde, buranın Türkiye'nin ekonomik ve verisel akışını düzenleyen, kuzey ile güney arasındaki enerji ve madde transferini dengeleyen devasa bir **"Load Balancer" (Yük Dengeleyici)** işlevi gördüğü anlaşılır. Vizyonumuz, yüzeysel bozkır anlatılarının, "kurak topraklar" klişelerinin ve arabesk söylemlerin çok ötesine geçerek **"Şereflikoçhisarlı Stratejik Sermayesi"**ni bilimsel, sosyolojik ve teknolojik bir titizlikle ele almaktır. Nakliyecilikteki operasyonel dehamızı, tuz madenciliğindeki kimyasal otoritemizi ve dünyanın dört bir yanına yayılmış, birbirine görünmez iplerle bağlı sarsılmaz hemşehrilik network'ümüzü (Peer-to-Peer Network) analiz ediyoruz. Biz burada, anlık ve fevri tepkilerin karşısına, Şereflikoçhisarlı'nın "bitiş çizgisini garantileyen, nefesi tükenmeyen, maraton koşan uzun yol performansını" kodluyoruz. Bu, bir **Maraton Algoritmasıdır** ve son nefese kadar çalışmaya programlanmıştır.
+
+---
+
+## 🏗️ 1.1 Sistem Mimarisi (System Architecture)
+
+Şereflikoçhisar'ın (SKH) operasyonel yapısı, merkezi bir çekirdek (Tuz Gölü) ve bu çekirdek etrafında dönen dağıtık bir lojistik ağdan oluşur. Aşağıdaki şema, bu karmaşık yapının basitleştirilmiş bir modelidir:
+
+```mermaid
+graph TD
+    A[Tuz Gölü (THE KERNEL)] -->|Mineral Verisi| B(Şereflikoçhisar Mainframe)
+    B -->|Zorluk & Sabır| C{Bozkır İşlemcisi}
+    C -->|Başarılı İşleme| D[Dayanıklılık & İrade]
+    C -->|Kritik Hata| E[Çay Molası (Reset)]
+    E --> B
+    D --> F[Lojistik Ağı (Output)]
+    F --> G(Global Dağıtım)
+    
+    style A fill:#fff,stroke:#333,stroke-width:4px
+    style B fill:#ffa500,stroke:#333,stroke-width:2px
+    style E fill:#ff4d4d,stroke:#333,stroke-width:2px,color:#fff
+```
+
+Bu mimaride **Tuz Gölü**, sistemin değişmez doğrusunu ve kaynak kodunu temsil eder. **Lojistik Ağı**, bu kaynaktan beslenen çıktıları (hizmet, ürün, kültür) dünyaya dağıtan arayüzdür.
+
+---
+
+## 💻 1.2 Teknik Envanter (Tech Stack)
+
+Bu sistemin kararlılığını sağlayan "donanım" ve "yazılım" bileşenleri aşağıdadır:
+
+| Katman (Layer) | Teknoloji (Technology) | Sürüm (Version) | Açıklama (Description) |
+| :--- | :--- | :--- | :--- |
+| **OS** | `BozkirOS` | `v2026 LTS` | (Long Term Suffering) - Zorluklara karşı güçlendirilmiş çekirdek. |
+| **Hardware** | `Axor 1840` / `Scania R-Series` | `Heavy Duty` | Yük işleme birimleri (Processing Units). |
+| **Database** | `Elders_Wisdom_DB` | `NoSQL` | (Not Only SQL) - Yazılı olmayan kurallar bütünü. |
+| **Network** | `Hemsehri-Protocol` | `P2P` | Merkeziyetsiz, sansürlenemez haberleşme ağı. |
+| **Security** | `Göz_Hakkı_Shield` | `v1.0` | Manevi firewall; izinsiz erişimi vicdanen engeller. |
+| **Energy** | `Carb-Heavy Diet` | `9000 kcal` | Bulgur pilavı ve yufka ekmek ile yüksek enerji yoğunluğu. |
+
 
 ---
 
@@ -181,7 +231,20 @@ Bu projeyi "Fork"lamak, bu kodu kendi hayatına entegre etmek veya bu kültürü
 
 ---
 
-## ❓ 12. Sıkça Sorulan Sorular (FAQ)
+## 🐛 12. Hata Ayıklama (Troubleshooting)
+
+Sistemde karşılaşabileceğiniz yaygın hatalar ve ("koca karı" ilaçları tadında) çözüm önerileri:
+
+*   **Error 404 - Yol Bulunamadı:** GPS sinyali kaybolursa panik yapmayın. En yakın kahvehaneye girip "Dayı, Ankara ne tarafta?" diye sormak (Manual Query), Google Maps'ten daha hızlı sonuç verir.
+*   **Error 500 - Internal Server Error (Ruh Daralması):** Aşırı strese bağlı sistem kilitlenmesi.
+    *   *Çözüm:* "Aman be ya, olduğu kadar" komutunu çalıştırın. Bir bardak Peçenek çayı için.
+*   **High Latency (Gecikme):** Aksaray yolunda çalışma var demektir.
+    *   *Çözüm:* Yapacak bir şey yok, sabır modülünü (Wait) devreye sokun.
+*   **Packet Loss (Emanet Kaybı):** Şereflikoçhisar protokolünde böyle bir hata teknik olarak imkansızdır. O emanet ya sahibine ulaşır ya da taşıyan o yolda ölür.
+
+---
+
+## ❓ 13. Sıkça Sorulan Sorular (FAQ)
 
 **Q: Şereflikoçhisarlıların "inatçı" olduğu doğru mu?**
 **A:** Bilimsel ve psikolojik literatürde buna basitçe inat denmez, **"Immutable Will"** (Değişmez İrade) veya "Persistence" (Sebat) denir. Bir Şereflikoçhisarlı bir karar verip bunu sisteme "Commit" ettikten, yani beynine ve kalbine yazdıktan sonra; "Rollback" (Geri alma) işlemi teknik olarak, biyolojik olarak, fiziksel olarak ve fıtrat olarak mümkün değildir. O iş olacaksa, dünya dursa, kıyamet kopsa yine olur. O karar, taşa yazılmış yazı gibidir.
@@ -194,7 +257,7 @@ Bu projeyi "Fork"lamak, bu kodu kendi hayatına entegre etmek veya bu kültürü
 
 ---
 
-## 👨‍💻 13. Proje Mimarı (Project Architect)
+## 👨‍💻 14. Proje Mimarı (Project Architect)
 
 <div align="center">
 
@@ -204,7 +267,7 @@ Bu projeyi "Fork"lamak, bu kodu kendi hayatına entegre etmek veya bu kültürü
 | 🎓 **Akademik:** Teknoloji Fakültesi - Üniversite Öğrencisi |
 | 📍 **Köken:** Şereflikoçhisar, Ankara - Tuzun Başkenti |
 | 🧠 **Uzmanlık:** Dağıtık Sistemler, Lojistik Algoritmalar, Kültürel Kodlama |
-| 🌐 **Bağlantılar:** [![GitHub](https://img.shields.io/badge/GitHub-bahattinyunus-181717?style=flat-square&logo=github)](https://github.com/bahattinyunus) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahattin%20Yunus-0077b5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/) |
+| 🌐 **Bağlantılar:** [![GitHub](https://img.shields.io/badge/GitHub-byc--core-181717?style=flat-square&logo=github)](https://github.com/byc-core) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahattin%20Yunus-0077b5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/) |
 
 </div>
 
